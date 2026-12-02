@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.5.3](https://github.com/klab365/asciidoc-viewer-azdevops/compare/asciidoc-viewer-azdevops-v1.5.2...asciidoc-viewer-azdevops-v1.5.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* resolve dependency peer and audit issues ([1ef67d9](https://github.com/klab365/asciidoc-viewer-azdevops/commit/1ef67d9ca1b82c01199499cd51aa5d4ce8215ccc))
+
 ## [1.5.2](https://github.com/klab365/asciidoc-viewer-azdevops/compare/asciidoc-viewer-azdevops-v1.5.1...asciidoc-viewer-azdevops-v1.5.2) (2026-11-16)
 
 
